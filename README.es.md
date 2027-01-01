@@ -7,6 +7,7 @@
 > **Estado:**
 > - **La carta se lee entera.** De 333 palabras en cifra, 332 son seguras y una es dudosa.
 > - **La clave no es nuestra.** Es la tabla de la embajada de Génova de 1577, que reconstruyó **Brice Dudout** en Cyphersolver. La hemos aplicado sin cambiar ningún valor.
+> - Aviso en Cyphersolver: [5930](https://github.com/dbourdeau/cyphersolver/issues/5930).
 > - No hemos encontrado ninguna lectura anterior, pero **hay un libro sin consultar que podría traerla** ([límites](#límites)).
 > - **Falta** que la revise una persona experta.
 

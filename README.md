@@ -7,6 +7,7 @@
 > **Status:**
 > - **The letter reads in full.** Of 333 words in cipher, 332 are sure and one is doubtful.
 > - **The key is not ours.** It is the table of the Genoa embassy of 1577, rebuilt by **Brice Dudout** in Cyphersolver. We applied it without changing any value.
+> - Notice in Cyphersolver: [5930](https://github.com/dbourdeau/cyphersolver/issues/5930).
 > - We have found no earlier reading, but **there is a book we have not consulted that may print it** ([limits](#limits)).
 > - **Still missing:** review by an expert.
 
