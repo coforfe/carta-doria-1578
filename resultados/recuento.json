@@ -1,0 +1,30 @@
+{
+ "signos": 660,
+ "signos_distintos": 214,
+ "signos_anulados": [
+  "65²",
+  "56²",
+  "11²",
+  "o²",
+  "p²",
+  "4²",
+  "15o²"
+ ],
+ "palabras_en_cifra": 333,
+ "seguras": 332,
+ "dudosas": [
+  {
+   "renglon": "1.20",
+   "texto": "vos",
+   "dudosa": true
+  }
+ ],
+ "sin_leer": 0,
+ "palabras_en_codigo": {
+  "de": 1,
+  "Lo": 1,
+  "Zum": 2,
+  "Zom": 4,
+  "1x": 1
+ }
+}
