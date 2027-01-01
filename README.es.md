@@ -5,7 +5,8 @@
 **Parte de la serie [Cartas en clave](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
 
 > **Estado:**
-> - **La carta se lee entera.** De 333 palabras en cifra, 332 son seguras y una es dudosa.
+> - **La carta se lee entera.** De 333 palabras en cifra, 332 salen seguras de los signos. La otra, *vos*, la confirma el borrador en claro.
+> - **El borrador existe** ([1411,237](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583817), lo señaló Dan Bourdeau el 1-1-2027) **y dice lo mismo**: lo comparamos después de publicar la lectura.
 > - **La clave no es nuestra.** Es la tabla de la embajada de Génova de 1577, que reconstruyó **Brice Dudout** en Cyphersolver. La hemos aplicado sin cambiar ningún valor.
 > - Aviso en Cyphersolver: [5930](https://github.com/dbourdeau/cyphersolver/issues/5930).
 > - No hemos encontrado ninguna lectura anterior, pero **hay un libro sin consultar que podría traerla** ([límites](#límites)).
@@ -103,6 +104,7 @@ La tabla que usa el programa está en [`analisis/tabla_genova_1577.py`](analisis
 | Palabras seguras | 332 (99,7 %) |
 | Palabras dudosas | 1 |
 | Palabras sin leer | 0 |
+| Letras iguales a las del borrador en claro | 1.399 de 1.404 |
 
 - **Comprobado: no es casualidad.** Medimos cuánto se parece la lectura al castellano, con las secuencias de cuatro letras del *Quijote*. La tabla da −2,01. La mejor de 1.000 tablas con los mismos valores barajados da −3,46 (semilla 20280101). Medida hecha después de leer.
 - **Comprobado: la tabla es anterior a esta lectura.** Se hizo con otras cartas y no se ha ajustado a esta.
@@ -111,7 +113,7 @@ La tabla que usa el programa está en [`analisis/tabla_genova_1577.py`](analisis
 ## Límites
 
 - **Puede estar ya impresa.** Rafael Vargas-Hidalgo publicó en 2002 la correspondencia de Felipe II con los Doria ([*Guerra y diplomacia en el Mediterráneo*](https://books.google.com/books/about/Correspondencia_in%C3%A9dita_de_Felipe_II_co.html?id=fCpL0AEACAAJ), Polifemo). No lo hemos consultado: **NO VERIFICADO**. Quien tenga el libro puede comprobar la lectura con él.
-- **No hemos encontrado la minuta en claro.** Hemos buscado en el catálogo de PARES y mirado algunos números vecinos, no el legajo entero.
+- **Comprobado: el borrador en claro dice lo mismo.** La primera versión de esta página decía que no lo habíamos encontrado. Está en el número anterior del legajo, [EST,LEG,1411,237](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583817), con la nota «cifra toda» al margen. Lo copiamos después de cerrar la lectura ([copia](transcripcion/minuta_1411_237.txt), [comparación](resultados/comparacion_minuta.json)): solo cambian la ortografía y un «se» («si [se] tratare dello»). Donde dudábamos, pone «y assi os encargo que **vos** por vuestra parte». Así que esta carta no estaba perdida: su texto se conservaba en claro al lado.
 - **Una sola copia.** Los signos los ha copiado un modelo de IA (Claude), que conocía la tabla, con un repaso de veinte sitios. No hay una segunda copia independiente.
 - **Ninguna persona experta** ha revisado la lectura.
 

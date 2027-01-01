@@ -5,7 +5,8 @@
 **Part of the series [Letters in cipher](https://github.com/coforfe/cartas-cifradas).**
 
 > **Status:**
-> - **The letter reads in full.** Of 333 words in cipher, 332 are sure and one is doubtful.
+> - **The letter reads in full.** Of 333 words in cipher, 332 come surely from the signs. The other one, *vos*, is confirmed by the draft in clear.
+> - **The draft exists** ([1411,237](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583817), pointed out by Dan Bourdeau on 1 January 2027) **and says the same**: we compared it after publishing the reading.
 > - **The key is not ours.** It is the table of the Genoa embassy of 1577, rebuilt by **Brice Dudout** in Cyphersolver. We applied it without changing any value.
 > - Notice in Cyphersolver: [5930](https://github.com/dbourdeau/cyphersolver/issues/5930).
 > - We have found no earlier reading, but **there is a book we have not consulted that may print it** ([limits](#limits)).
@@ -103,6 +104,7 @@ The table used by the program is in [`analisis/tabla_genova_1577.py`](analisis/t
 | Sure words | 332 (99.7 %) |
 | Doubtful words | 1 |
 | Words not read | 0 |
+| Letters equal to those of the draft in clear | 1,399 of 1,404 |
 
 - **Checked: it is not chance.** We measured how close the reading is to Spanish, with the four-letter sequences of the *Quijote*. The table scores −2.01. The best of 1,000 tables with the same values shuffled scores −3.46 (seed 20280101). Measured after the reading.
 - **Checked: the table is older than this reading.** It was made with other letters and was not adjusted to this one.
@@ -111,7 +113,7 @@ The table used by the program is in [`analisis/tabla_genova_1577.py`](analisis/t
 ## Limits
 
 - **It may already be in print.** Rafael Vargas-Hidalgo published the correspondence of Philip II with the Dorias in 2002 ([*Guerra y diplomacia en el Mediterráneo*](https://books.google.com/books/about/Correspondencia_in%C3%A9dita_de_Felipe_II_co.html?id=fCpL0AEACAAJ), Polifemo). We have not consulted it: **NOT CHECKED**. Anyone who has the book can check the reading against it.
-- **We have not found the minute in clear.** We searched the PARES catalogue and looked at some neighbouring numbers, not at the whole bundle.
+- **Established: the draft in clear says the same.** The first version of this page said that we had not found it. It is the item just before in the bundle, [EST,LEG,1411,237](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3583817), with the note "cifra toda" in the margin. We copied it after the reading was closed ([copy](transcripcion/minuta_1411_237.txt), [comparison](resultados/comparacion_minuta.json)): only the spelling changes, and one "se" ("si [se] tratare dello"). Where we had a doubt it has "y assi os encargo que **vos** por vuestra parte". So this letter was not lost: its text survived in clear next to it.
 - **One copy only.** The signs were copied by an AI model (Claude) that knew the table, with a second look at twenty places. There is no second independent copy.
 - **No expert** has reviewed the reading.
 

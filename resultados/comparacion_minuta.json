@@ -1,0 +1,38 @@
+{
+ "palabras_lectura": 335,
+ "palabras_minuta": 337,
+ "letras_lectura": 1404,
+ "letras_minuta": 1403,
+ "letras_iguales": 1399,
+ "letras_iguales_%": 99.6,
+ "diferencias_palabra": [
+  {
+   "lectura": "eleccion",
+   "minuta": "election"
+  },
+  {
+   "lectura": "quescrivis",
+   "minuta": "que escrivis"
+  },
+  {
+   "lectura": "se",
+   "minuta": ""
+  },
+  {
+   "lectura": "rrecebido",
+   "minuta": "recibido"
+  },
+  {
+   "lectura": "haveys",
+   "minuta": "aveys"
+  },
+  {
+   "lectura": "sobrello",
+   "minuta": "sobre ello"
+  },
+  {
+   "lectura": "adonde",
+   "minuta": "a donde"
+  }
+ ]
+}
